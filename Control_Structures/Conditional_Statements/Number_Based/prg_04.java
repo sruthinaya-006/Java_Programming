@@ -7,9 +7,10 @@ class Main {
         System.out.println("Enter a Number 2:");
         int num2=sc.nextInt();
         int diff=num1-num2;
+        System.out.printf("The difference between number 1 and number 2 is : %d",+diff);
         if(diff%2==0)
-            System.out.println("Even"); 
+            System.out.println("The difference is a Even number"); 
         else 
-            System.out.println("Odd");
+            System.out.println("The difference is a Odd number");
     }
 }
