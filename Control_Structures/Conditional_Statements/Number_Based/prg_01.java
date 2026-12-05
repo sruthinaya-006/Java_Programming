@@ -8,7 +8,9 @@ class Main {
         int num2=sc.nextInt();
         if(num1>num2)
             System.out.println("Number 1 is greater than Number 2");
+        else if(num2>num1)
+            System.out.println("Number 2 is greater than Number 1"); 
         else
-            System.out.println("Number 2 is greater than Number 1");       
+            System.out.println("Both are equal");
     }
 }
