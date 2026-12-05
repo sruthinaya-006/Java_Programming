@@ -5,8 +5,8 @@ class Main {
         System.out.println("Enter a Number:");
         int num1=sc.nextInt();
         if(num1%2==0)
-            System.out.println("Even"); 
+            System.out.println("The entered number is Even"); 
         else 
-            System.out.println("Odd");
+            System.out.println("The entered number is Odd");
     }
 }
