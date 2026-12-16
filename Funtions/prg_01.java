@@ -10,7 +10,7 @@ public class Main {
             if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') {
                 vcount++;
             }
-            else {
+            else if(ch>='a'&&ch<='z'){
                 ccount++;
             }
         }
